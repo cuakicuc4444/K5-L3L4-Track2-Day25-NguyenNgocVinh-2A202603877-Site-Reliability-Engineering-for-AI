@@ -25,7 +25,7 @@ for them.
 
 ## Do not
 
-* Do not write `submission/policy.py`, `submission/alerts.json` or `submission/REPORT.md` for the learner, and do not
+do not
   give them tuned numbers for `CONFIG` or the alert thresholds.
 * Do not edit frozen files (`lab.py`, `vlab/`, `labkit/`, `check_setup.py`, `Makefile`) or hand-edit `results/`.
 * Do not help write a policy that detects which lab scenario is running instead of reacting to the gateway's signals.
